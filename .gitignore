@@ -1,0 +1,25 @@
+//What's the content I can write here in the .gitignore file?# Ignore node_modules
+node_modules/       
+# Ignore build output
+dist/   
+# Ignore logs
+logs/   
+
+# Ignore environment variables.env
+.env            
+# Ignore IDE specific files
+.vscode/
+.idea/  
+
+# Ignore OS generated files
+.DS_Store   
+Thumbs.db   
+# Ignore coverage reports
+coverage/       
+# Ignore npm debug logs
+npm-debug.log*
+# Ignore yarn debug logs
+yarn-debug.log*
+yarn-error.log*         
+
+    

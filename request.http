@@ -1,0 +1,26 @@
+GET http://localhost:3000/api/getAllEmployees   
+### 
+
+POST http://localhost:3000/api/addEmployee
+Content-Type: application/json  
+
+{
+    "first_name": "Shan",
+    "last_name": "Nie",
+    "hire_date": "2023-03-01",
+    "position": "Software Engineer"
+}   
+
+###
+get http://localhost:3000/api/getEmployeeById/4
+### 
+
+DELETE http://localhost:3000/api/deleteEmployee/5
+
+### 
+post http://localhost:3000/api/updateEmployeePosition/4
+Content-Type: application/json      
+
+{
+    "position": "Senior Finance Manager"
+}
