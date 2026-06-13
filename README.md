@@ -1,6 +1,6 @@
 # EMPL_NodeJSAPI
 
-A simple Node.js API project using  type script, express,mysql.
+A simple Node.js API project using  type script,node.js, express,mysql.
 
 ## Features
 
@@ -12,13 +12,13 @@ A simple Node.js API project using  type script, express,mysql.
 
 1. Clone the repository.
 2. Configure your mysql db.
-3，Run `npm install`.
+3. Run `npm install`.
 
 ## Usage
 
 - Start the server with `npm start`.
 - Access API endpoints at `http://localhost:3000`.
--- You can also test the APIs by referring to the 'request.http' file if you installed 'REST Client' extension in VS Code.
+- Refer to the 'request.http'(Need to install 'REST Client' extension in VS Code) to test the API.
 
 ## Notes
  The codes are written with the help of github copilot
