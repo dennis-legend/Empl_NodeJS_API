@@ -1,5 +1,6 @@
 import express, { Application, Router } from "express";
 import { EmplController } from "../controllers/EmplController";
+import cors from "cors";
 
 export class EmplRoutes {
   private router: Router = Router();
@@ -9,6 +10,11 @@ export class EmplRoutes {
   constructor(app: Application) {
     this.app = app;
     this.router.use(express.json());
+    this.router.use(cors({
+      origin:"*",
+      // methods: ["GET", "POST", "DELETE", "PUT"],
+      // allowedHeaders: ["Content-Type", "Authorization"],
+    }));
     this.app.use("/api", this.router);
   }
   public loadRoutes(): void {
